@@ -1,0 +1,171 @@
+body {
+    background: radial-gradient(circle , #43e97b 0%, #0b0b0c 78%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 32px;
+    background: rgba(0, 0, 0);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100px;
+    height: 76px;
+    gap: 24px;
+}
+
+.gombok {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: nowrap;
+    overflow: visible;
+}
+
+.gomb {
+    white-space: nowrap;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #cfd6d9;
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.gomb:hover {
+    border-color: #00ff66;
+    color: #fff;
+}
+
+.gomb.active {
+    background: #009E49;
+    border-color: #00ff66;
+    color: #fff;
+    box-shadow: 0 0 12px rgba(0, 255, 102, 0.45);
+}
+
+/* Több kategória lenyíló */
+.more-wrap {
+    position: relative;
+}
+
+.more-menu {
+    position: absolute;
+    top: calc(100% + 22px); /* lejjebb tolva a header aljától */
+    right: 0;
+    width: 440px;
+    max-width: calc(100vw - 40px);
+    max-height: none; /* ne vágja le görgetéssel, ha 3 oszlopos */
+    overflow: visible;
+    padding: 16px;
+    border-radius: 20px;
+    background: rgba(12, 14, 16, 0.96);
+    border: 1px solid rgba(0, 255, 102, 0.25);
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(14px);
+    display: none;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    z-index: 2000;
+}
+
+.more-menu.open {
+    display: grid;
+}
+
+.more-menu .gomb {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #d6dde0;
+    border-radius: 10px;
+    padding: 7px 10px;
+    font-size: 13px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.more-menu .gomb:hover {
+    background: rgba(0, 158, 73, 0.25);
+    border-color: #00ff66;
+    color: #fff;
+}
+
+.more-menu .gomb.active {
+    background: #009E49;
+    border-color: #00ff66;
+    color: #fff;
+}
+
+#logo {
+    scale: 0.7;
+}
+.gomb {
+    background-color: #009E49;
+    border-radius: 32px;
+    font-size: 18px;
+    padding: 8px 18px;
+}
+.gombok {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+}
+.gombok a {
+    color: #a5afb2;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.gombok a:hover{
+    color: white;
+}
+
+.filmek {
+    margin: 5vh 15vh 0 15vh;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 50px;
+    padding: 30px;
+    align-items: start;
+}
+
+.film {
+    width: 100%;
+    height: 420px;
+    border-radius: 32px;
+    overflow: hidden;
+    box-shadow: 0px 10px 20px 0px rgba(0,0,0,0.15);
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+.film:hover{
+    transform: scale(1.05);
+    transition: transform 0.5s ease;
+    box-shadow: 0 0 15px #00ff66,
+                0 0 30px #00ff66,
+                0 0 45px #00ff66;
+}
+
+.film img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 32px;
+    transition: transform 0.5s ease;
+}

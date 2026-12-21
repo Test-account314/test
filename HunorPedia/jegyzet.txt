@@ -1,0 +1,206 @@
+dropolom az account funkicót átmenetelileg
+    <a href="account.html" class="gomb">Account</a>
+
+
+    ------->
+    setting helyett acount
+---------------------------------------------------------------
+kategoraik
+1. Bocchi the Rock!
+
+🔴 Fő: Slice of Life
+
+Egyéb: Comedy, Music, CGDCT
+
+2. My Dress-Up Darling
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, Slice of Life, Ecchi
+
+3. Our Dating Story
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, School, Slice of Life
+
+4. Shikimori's Not Just a Cutie
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, School, Slice of Life
+
+5. The Angel Next Door Spoils Me Rotten
+
+🔴 Fő: Romance
+
+Egyéb: Slice of Life, Comedy, School
+
+6. The Fragrant Flower Blooms with Dignity
+
+🔴 Fő: Romance
+
+Egyéb: Drama, Comedy, School, Slice of Life
+
+7. Cyberpunk: Edgerunners
+
+🔴 Fő: Sci-Fi
+
+Egyéb: Action, Cyberpunk, Drama, Thriller, Tragedy
+
+8. Dandadan
+
+🔴 Fő: Supernatural
+
+Egyéb: Action, Comedy, Romance, Sci-Fi, Horror, Mystery
+
+9. Call of the Night
+
+🔴 Fő: Romance
+
+Egyéb: Supernatural, Vampire, Comedy, Slice of Life, Drama
+
+10. Rascal Does Not Dream of Bunny Girl Senpai
+
+🔴 Fő: Romance
+
+Egyéb: Drama, Supernatural, Psychological, Mystery, School, Slice of Life
+
+11. Oshi no Ko
+
+🔴 Fő: Drama
+
+Egyéb: Mystery, Psychological, Supernatural, Showbiz, Thriller, Revenge
+
+12. The Quintessential Quintuplets
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, Harem, School, Slice of Life
+
+13. A Couple of Cuckoos
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, Harem, School, Drama, Slice of Life
+
+14. A Silent Voice
+
+🔴 Fő: Drama
+
+Egyéb: Romance, Slice of Life, Psychological
+
+15. I Want to Eat Your Pancreas
+
+🔴 Fő: Drama
+
+Egyéb: Romance, Tragedy, Slice of Life, Coming of Age
+
+16. Your Name
+
+🔴 Fő: Romance
+
+Egyéb: Drama, Supernatural, Fantasy, Mystery, Coming of Age
+
+17. Horimiya
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, Slice of Life, School
+
+18. Komi Can't Communicate
+
+🔴 Fő: Comedy
+
+Egyéb: Romance, Slice of Life, School
+
+19. More Than a Married Couple, But Not Lovers
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, Ecchi, Harem, School, Slice of Life
+
+20. Kiznaiver
+
+🔴 Fő: Sci-Fi
+
+Egyéb: Romance, Drama, Psychological, Mystery, School
+
+21. Blue Box
+
+🔴 Fő: Romance
+
+Egyéb: Sports, Drama, Slice of Life, School
+
+22. Haikyuu!!
+
+🔴 Fő: Sports
+
+Egyéb: Comedy, Drama, School, Shounen, Coming of Age
+
+23. Medaka Kuroiwa Is Impervious to My Charms
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, Harem, School, Slice of Life
+
+24. Don't Toy with Me, Miss Nagatoro
+
+🔴 Fő: Comedy
+
+Egyéb: Romance, Slice of Life, School, Ecchi
+
+25. Suzume
+
+🔴 Fő: Adventure
+
+Egyéb: Fantasy, Romance, Drama, Supernatural, Mystery
+
+26. Your Lie in April
+
+🔴 Fő: Romance
+
+Egyéb: Drama, Music, Slice of Life, School, Coming of Age
+
+27. Rent-a-Girlfriend
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, Harem, Drama, Slice of Life, College
+
+28. Takopi's Original Sin
+
+🔴 Fő: Psychological
+
+Egyéb: Drama, Sci-Fi, Mystery, Tragedy, Thriller, Dark
+
+29. My Love Story with Yamada-kun at Lv999
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, Slice of Life, Gaming, Drama
+
+30. Alya Sometimes Hides Her Feelings in Russian
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, School, Slice of Life, Harem
+
+31. Hokkaido Gals Are Super Adorable!
+
+🔴 Fő: Romance
+
+Egyéb: Comedy, Slice of Life, School, Ecchi
+
+32. Days with My Stepsister
+
+🔴 Fő: Drama
+
+Egyéb: Romance, Slice of Life, Psychological, School
+
+33. Blue Spring Ride (Ao Haru Ride)
+
+🔴 Fő: Romance
+
+Egyéb: Drama, Slice of Life, School, Coming of Age
+
